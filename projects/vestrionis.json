@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "slug": "vestrionis",
+  "name": "Vestrionis",
+  "tagline": "Fixed-term BNB and USDC liquidity vaults with soulbound ERC-721 receipts on BNB Smart Chain.",
+  "description": "Vestrionis is a DeFi platform for fixed-term on-chain liquidity vaults with soulbound ERC-721 receipts. The Vestria Liquidity Vault accepts fixed-term BNB and USDC deposits for 3, 6, 12 or 24 months and issues a non-transferable receipt NFT. Token Vestria (VRIA) is a BEP-20 asset on BNB Smart Chain; liquidity sits in a PancakeSwap V3 VRIA/USDC pool with LP locked via UNCX until December 2036. Contracts are source-verified and 12 public automated security reviews are published at https://vestrionis.io/audits.html. The DApp is available at https://vestrionis.io/vault/.",
+  "logo_url": "https://vestrionis.io/vestria-icon-512.png",
+  "website_url": "https://vestrionis.io/",
+  "social_links": {
+    "github": "https://github.com/vestrionis"
+  },
+  "primary_category_id": "defi",
+  "subcategory_id": "yield",
+  "tags": [
+    "yield",
+    "vault",
+    "bsc"
+  ],
+  "chains": [
+    {
+      "chain_id": "bnb-smart-chain",
+      "addresses": [
+        {
+          "address": "0x2AbE412185365e04BA3998C894Fc616Ee58E8b89",
+          "address_kind": "contract"
+        },
+        {
+          "address": "0xB63763a285335B1Cc087C36c95983a8dF279cd58",
+          "address_kind": "contract"
+        }
+      ]
+    }
+  ]
+}
